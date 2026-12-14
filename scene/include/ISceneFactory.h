@@ -5,6 +5,9 @@
 #ifndef ISCENEFACTORY_H
 #define ISCENEFACTORY_H
 
+#include <IScene.h>
+#include <memory>
+
 namespace Lu
 {
     class ISceneFactory
@@ -15,7 +18,7 @@ namespace Lu
             /**
              * Создаёт сцену
              */
-            virtual void create() = 0;
+            virtual std::unique_ptr<IScene> create() = 0;
     };
 }
 

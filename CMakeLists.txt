@@ -6,9 +6,12 @@ set(CMAKE_CXX_STANDARD 26)
 set(SCENE_INCLUDE
         scene/include/ISceneFactory.h
         scene/include/IScene.h
+        scene/include/SimpleSceneFactory.h
 )
 
-add_library(Ludus STATIC ${SCENE_INCLUDE})
+set(SCENE_SRC scene/src/SimpleSceneFactory.cpp)
+
+add_library(Ludus STATIC ${SCENE_INCLUDE} ${SCENE_SRC})
 
 target_include_directories(Ludus PUBLIC
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/scene/include>  # ← путь до include/
