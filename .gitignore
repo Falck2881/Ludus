@@ -1,0 +1,28 @@
+# Папки сборки CMake и IDE
+build/
+cmake-build-*/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Файлы Visual Studio / VS Code
+.vs/
+.vscode/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.user
+
+# Скомпилированные бинарные файлы (на всякий случай)
+*.obj
+*.lib
+*.exe
+*.dll
+*.pdb
+*.a
+*.so
+
+# Временные файлы
+*.swp
+*~
