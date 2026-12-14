@@ -8,7 +8,7 @@ set(SCENE_INCLUDE
         scene/include/IScene.h
 )
 
-add_library(Ludus STATIC ${SCENE_INCLUDE} ${SCENE_SRC})
+add_library(Ludus STATIC ${SCENE_INCLUDE})
 
 target_include_directories(Ludus PUBLIC
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/scene/include>  # ← путь до include/
