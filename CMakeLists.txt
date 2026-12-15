@@ -7,7 +7,7 @@ set(SCENE_INCLUDE
         scene/include/ISceneFactory.h
         scene/include/IScene.h
         scene/include/SimpleSceneFactory.h
-        graphics/include/IDrawable.h
+        graphics/include/IRenderObject.h
 )
 
 set(SCENE_SRC scene/src/SimpleSceneFactory.cpp)

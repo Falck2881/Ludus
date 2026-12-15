@@ -10,9 +10,9 @@ namespace Lu
     /**
      * Рисуемый объект
      */
-    class IDrawable
+    class IRenderObject
     {
-        virtual ~IDrawable() = default;
+        virtual ~IRenderObject() = default;
 
         /**
          * Рисует ваш объект
