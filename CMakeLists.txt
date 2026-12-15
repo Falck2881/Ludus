@@ -15,6 +15,7 @@ set(SCENE_SRC scene/src/SimpleSceneFactory.cpp)
 add_library(Ludus STATIC ${SCENE_INCLUDE} ${SCENE_SRC})
 
 target_include_directories(Ludus PUBLIC
-        $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/scene/include>  # ← путь до include/
+        $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/scene/include>
+        $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/graphics/include># ← путь до include/
         $<INSTALL_INTERFACE:include>
 )
