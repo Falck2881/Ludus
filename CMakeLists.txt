@@ -7,10 +7,11 @@ set(SCENE_INCLUDE
         scene/include/ISceneFactory.h
         scene/include/IScene.h
         scene/include/SimpleSceneFactory.h
-        graphics/include/IRenderObject.h
+        graphics/include/IGameObject.h
 )
 
-set(SCENE_SRC scene/src/SimpleSceneFactory.cpp)
+set(SCENE_SRC scene/src/SimpleSceneFactory.cpp
+        graphics/include/IRender.h)
 
 add_library(Ludus STATIC ${SCENE_INCLUDE} ${SCENE_SRC})
 

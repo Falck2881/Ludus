@@ -5,20 +5,17 @@
 #ifndef IDRAWABLE_H
 #define IDRAWABLE_H
 
+#include <IGameObject.h>
+
+#include "IRender.h"
+
 namespace Lu
 {
     /**
-     * Рисуемый объект
+     * Игровой объект
      */
-    class IRenderObject
+    class IGameObject: IRender
     {
-        virtual ~IRenderObject() = default;
-
-        /**
-         * Рисует ваш объект
-         */
-        virtual void draw() = 0;
-
         /**
          * Перемещение объекта
          */
