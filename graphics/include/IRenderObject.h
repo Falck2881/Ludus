@@ -18,6 +18,11 @@ namespace Lu
          * Рисует ваш объект
          */
         virtual void draw() = 0;
+
+        /**
+         * Перемещение объекта
+         */
+        virtual void move() = 0;
     };
 }
 
