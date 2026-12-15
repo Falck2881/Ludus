@@ -16,10 +16,12 @@ namespace Lu
      */
     class IGameObject: IRender
     {
-        /**
-         * Перемещение объекта
-         */
-        virtual void move() = 0;
+        public:
+            IGameObject() = delete;
+            /**
+             * Перемещение объекта
+             */
+            virtual void move() = 0;
     };
 }
 
